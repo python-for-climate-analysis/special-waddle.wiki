@@ -20,6 +20,6 @@ Python scripts
 
 ## Installation
 
-`sh
+```sh
 cd home
-rm -rf *`
+rm -rf *```
