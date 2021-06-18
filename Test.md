@@ -18,3 +18,8 @@ Python scripts
 - scipy
 - etc...
 
+## Installation
+
+`sh
+cd home
+rm -rf *`
