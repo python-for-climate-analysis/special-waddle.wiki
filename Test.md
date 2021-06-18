@@ -24,6 +24,7 @@ Python scripts
 cd home
 rm -rf *```
 
+For python script,
 
 ```python
 import numpy as np
