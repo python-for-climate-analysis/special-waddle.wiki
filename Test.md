@@ -27,7 +27,7 @@ rm -rf *
 
 For python script,
 
-```sh
+```python
 import numpy as np
 import seaborn as sns
 ```
