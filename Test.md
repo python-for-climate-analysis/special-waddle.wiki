@@ -24,6 +24,7 @@ Python scripts
 cd home
 rm -rf *```
 
+
 ```python
 import numpy as np
 import seaborn as sns```
