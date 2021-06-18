@@ -7,3 +7,14 @@
 - four
 
 문서편집기, 한글도 가능하넹 [링크](https://www.naver.com)
+
+> 이런 방식으로 매뉴얼을 써보장
+
+## Preparation
+
+Python scripts
+
+- numpy
+- scipy
+- etc...
+
