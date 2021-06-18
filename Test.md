@@ -22,10 +22,12 @@ Python scripts
 
 ```sh
 cd home
-rm -rf *```
+rm -rf *
+```
 
 For python script,
 
-```python
+```sh
 import numpy as np
-import seaborn as sns```
+import seaborn as sns
+```
