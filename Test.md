@@ -189,12 +189,12 @@ You can continue to install other packages in this environment:
 
     The easiest way to install MetPy is through pip
     ```bash
-    $ pip install seawater
+    $ pip install metpy
     ```
 
     or
     ```bash
-    $ conda install -c conda-forge seawater
+    $ conda install -c conda-forge metpy
     ```
 
     This will build and install MetPy into your current Python installation.
