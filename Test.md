@@ -112,9 +112,10 @@ You can continue to install other packages in this environment:
    Some platforms you might get
    >ImportError: Regrid(filename) requires PIO and does not work if ESMF has not been built with MPI support. 
 
-   **So, I highly recommend to install ESMPy version as below:**
+   **So, I highly recommend installing ESMPy version as below:**
    ```bash
-   $ conda install -c conda-forge xesmf esmpy=7.1.0 dask scipy jupyterlab
+   $ conda install -c conda-forge xesmf esmpy=7.1.0
+   $ conda install -c conda-forge dask scipy jupyterlab
    ```
 
 * [pyroms](https://github.com/ESMG/pyroms) for ROMS (Regional Ocean Modeling System):
