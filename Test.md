@@ -36,7 +36,7 @@ After the installation, create a new clean environment with conda:
 conda create -n xesmf_env python=3.7
 ``` 
 
-Activate the environment:
+Once the conda environment is created, you must activate conda environment:
 ```bash
 conda activate xesmf_env
 echo "conda activate xesmf_env" >> .~/.bashrc
@@ -44,13 +44,32 @@ echo "conda activate xesmf_env" >> .~/.bashrc
 
 ## Python-3 packages for modeling and analysis
 
+You can continue to install other packages in this environment:
+
+* [wrf-python](https://wrf-python.readthedocs.io/en/latest/):
+
+   > A collection of diagnostic and interpolation routines for use with output from the Weather Research and Forecasting (WRF-ARW) Model. This package provides over 30 diagnostic calculations, several interpolation routines, and utilities to help with plotting via cartopy, basemap, or PyNGL. The functionality is similar to what is provided by the NCL WRF package.
+
+   Required dependencies: Python 3.5+, numpy 1.11+, wrapt 1.10+, and setuptools 38.0+
+
+   Highly recommended packages: xarray 0.7.0+, PyNIO 1.4.3+, and netcdf4-python 1.2.0+
+
+   Plotting packages: PyNGL 1.4.3+, matplotlib 1.4.3+, cartopy 0.13+, and basemap 1.0.8+
+
+   Installing via Conda:
+   ```bash
+   conda install -c conda-forge wrf-python xarray pynio netcdf4-python pyngl matplotlib cartopy basemap
+   ```
+
 * [xESMF](https://xesmf.readthedocs.io/en/latest/index.html) (python>=3.5) for regridding:
 
    >It uses ESMF/ESMPy as backend and can regrid between general curvilinear grids with all ESMF regridding algorithms, such as a bilinear, conservative and nearest neighbor.
 
+   Highly recommended packages: xarray, dask, netCDF4, matplotlib, cartopy, scipy, and jupyterlab
+
    Getting xESMF is as simple as:
    ```bash
-   conda install -c conda-forge xesmf
+   conda install -c conda-forge xesmf xarray dask netCDF4 matplotlib cartopy scipy jupyterlab
    ```
 
    Some platforms you might get
@@ -58,26 +77,14 @@ echo "conda activate xesmf_env" >> .~/.bashrc
 
    So, I highly recommend to install ESMPy version as below:
    ```bash
-   conda install -c conda-forge xesmf esmpy=7.1.0.
+   conda install -c conda-forge xesmf esmpy=7.1.0 xarray dask netCDF4 matplotlib cartopy scipy jupyterlab
    ```
 
 * Extra packages
 
-   * [matplotlib](https://matplotlib.org/) (>=3.4) for plotting:
-
-      Matplotlib is a comprehensive library for creating static, animated, and interactive visualizations in Python.
-
-   * dask
-   * netCDF4
-   * cartopy
-
-   * pandas
-   * xarray
-   * numpy
-   * scipy
-   * ...
-
-* compiler
+   ```bash
+   conda install -c conda-forge seaborn
+   ```
 
 
 
