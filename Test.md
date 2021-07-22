@@ -60,6 +60,8 @@ You can continue to install other packages in this environment:
    ```bash
    conda install -c conda-forge wrf-python xarray pynio netcdf4 pyngl matplotlib cartopy basemap
    ```
+![dd](./img/conda_install_wrf_python.png)
+
 
 * [xESMF](https://xesmf.readthedocs.io/en/latest/index.html) (python>=3.5) for regridding:
 
