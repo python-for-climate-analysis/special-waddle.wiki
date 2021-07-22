@@ -52,13 +52,13 @@ You can continue to install other packages in this environment:
 
    Required dependencies: ```Python 3.5+, numpy 1.11+, wrapt 1.10+, and setuptools 38.0+```
 
-   Highly recommended packages: ```xarray 0.7.0+, PyNIO 1.4.3+, and netcdf4-python 1.2.0+```
+   Highly recommended packages: ```xarray 0.7.0+, PyNIO 1.4.3+, and netcdf4 1.2.0+```
 
    Plotting packages: ```PyNGL 1.4.3+, matplotlib 1.4.3+, cartopy 0.13+, and basemap 1.0.8+```
 
    Installing via Conda:
    ```bash
-   conda install -c conda-forge wrf-python xarray pynio netcdf4-python pyngl matplotlib cartopy basemap
+   conda install -c conda-forge wrf-python xarray pynio netcdf4 pyngl matplotlib cartopy basemap
    ```
 
 * [xESMF](https://xesmf.readthedocs.io/en/latest/index.html) (python>=3.5) for regridding:
