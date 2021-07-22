@@ -13,12 +13,12 @@
 2. In your terminal, run the installer:
 * anaconda2 (https://docs.anaconda.com/anaconda/install/linux/)
    ```bash
-   bash Anaconda3-2020.02-Linux-x86_64.sh
+   $ bash Anaconda3-2020.02-Linux-x86_64.sh
    ```
 
 * miniconda (https://docs.conda.io/en/latest/miniconda.html)
    ```bash
-   bash Miniconda3-latest-Linux-x86_64.sh
+   $ bash Miniconda3-latest-Linux-x86_64.sh
    ```
 
 3. Follow the prompts on the installer screens.
@@ -33,13 +33,13 @@
 
 After the installation, create a new clean environment with conda:
 ```bash
-conda create -n xesmf_env python=3.7
+$ conda create -n xesmf_env python=3.7
 ``` 
 
 Once the conda environment is created, you must activate conda environment:
 ```bash
-conda activate xesmf_env
-echo "conda activate xesmf_env" >> .~/.bashrc
+$ conda activate xesmf_env
+$ echo "conda activate xesmf_env" >> .~/.bashrc
 ```
 
 ## Installing python packages
@@ -58,7 +58,7 @@ You can continue to install other packages in this environment:
 
    Installing via Conda:
    ```bash
-   conda install -c conda-forge wrf-python xarray pynio netcdf4 pyngl matplotlib cartopy basemap
+   $ conda install -c conda-forge wrf-python xarray pynio netcdf4 pyngl matplotlib cartopy basemap
    ```
 
    The following packages will be downloaded:
@@ -94,7 +94,9 @@ You can continue to install other packages in this environment:
 
    Installing extra packages:
    ```bash
-   conda install -c conda-forge pynio netcdf4 pyngl matplotlib cartopy basemap
+   $ conda install -c conda-forge netcdf4 matplotlib cartopy basemap
+   $ conda install -c conda-forge pynio
+   $ conda install -c conda-forge pyngl
    ```
 
 
@@ -106,18 +108,20 @@ You can continue to install other packages in this environment:
 
    Getting xESMF is as simple as:
    ```bash
-   conda install -c conda-forge xesmf
+   $ conda install -c conda-forge xesmf
    ```
 
    Some platforms you might get
    >ImportError: Regrid(filename) requires PIO and does not work if ESMF has not been built with MPI support. 
 
-   So, I highly recommend to install ESMPy version as below:
+   **So, I highly recommend to install ESMPy version as below:**
    ```bash
-   conda install -c conda-forge xesmf esmpy=7.1.0 dask scipy jupyterlab
+   $ conda install -c conda-forge xesmf esmpy=7.1.0 dask scipy jupyterlab
    ```
 
 * [pyroms](https://github.com/ESMG/pyroms) for ROMS (Regional Ocean Modeling System):
+
+   **Requirements**
 
    The following are required and are all available from Conda-Forge.
 
@@ -127,9 +131,9 @@ You can continue to install other packages in this environment:
     * matplotlib
     * basemap
     * netcdf4
-    * **cftime**
-    * **lpsolve55**
-    * **pip**
+    * cftime
+    * lpsolve55
+    * pip
 
     The following is optional: Pyroms can be built and run without it but some of the functionality will be missing.
 
@@ -138,17 +142,84 @@ You can continue to install other packages in this environment:
 
     The following is optional and provides high-resolution coastlines for basemap:
 
-    * **basemap-data-hires**
+    * basemap-data-hires
+
+    Install the additional packages without duplication:
 
     ```bash
-    conda install -c conda-forge cftime lpsolve55 pip
+    $ conda install -c conda-forge cftime lpsolve55 pip basemap-data-hires
     ```
 
+    **Install from source** ([URL](https://github.com/ESMG/pyroms#install-from-source))
+
+    To clone a copy of the source and install the pyroms packages, you can use the following commands
+    ```bash
+    # Cd to a convenient directory
+    $ git clone https://github.com/ESMG/pyroms.git
+    $ pip install -e pyroms/pyroms
+    $ pip install -e pyroms/pyroms_toolbox
+    $ pip install -e pyroms/bathy_smoother
+    ```
+
+    This installs three PIP packages with the names pyroms, pyroms_toolbox, and bathy_smoother, each with an eponymous module.
+
+    An editable-mode installation is recommended because it means changes you make to your copy of the source code will take effect when you import the modules. If you don't want this you can omit the "-e" option
+
+    The "pip install" command runs "python setup.py install" (or "python setup.py develop" with the "-e" switch) in each of the subdirectories listed. The "pip install" form is recommended because it allows easy removal (see below)
+
+    The above should work on most Linux and on OSX with the system gcc and gfortran compilers. They have also been verified to work in a Conda environment on Windows, provided you install the m2w64-gcc and m2w64-gfortran compilers.
+
+
+* [metpy](https://unidata.github.io/MetPy/latest/index.html) for reading, visualizing, and performing calculations with weather data:
+
+   > This is a Python re-write of the CSIRO seawater toolbox (SEAWATER-3.3) for calculating the properties of sea water. The package uses the formulas from Unesco’s joint panel on oceanographic tables and standards, UNESCO 1981 and UNESCO 1983 (EOS-80). In general, MetPy tries to support minor versions of dependencies released within the last two years. For Python itself, that generally means supporting the last two minor releases; MetPy currently supports Python >= 3.6.
+
+    **Requirements**
+    ```
+    matplotlib >= 2.1.0
+    numpy >= 1.16.0
+    pandas >= 0.24.0
+    pint >= 0.10.1
+    pooch >= 0.1
+    pyproj >= 2.3.0
+    scipy >= 1.0.0
+    traitlets >= 4.3.0
+    xarray >= 0.14.1
+    ```
+
+    **Installation**
+
+    The easiest way to install MetPy is through pip
+    ```bash
+    $ pip install seawater
+    ```
+
+    or
+    ```bash
+    $ conda install -c conda-forge seawater
+    ```
+
+    This will build and install MetPy into your current Python installation.
+
+
+
+* [seawater](http://pythonhosted.org/seawater) for calculating the properties of seawater:
+
+   > This is a Python re-write of the CSIRO seawater toolbox (SEAWATER-3.3) for calculating the properties of sea water. The package uses the formulas from Unesco’s joint panel on oceanographic tables and standards, UNESCO 1981 and UNESCO 1983 (EOS-80).
+
+    Install
+    ```bash
+    $ pip install seawater
+    ```
+    or
+    ```bash
+    $ conda install -c conda-forge seawater
+    ```
 
 * Extra packages
 
    ```bash
-   conda install -c conda-forge seaborn ...
+   $ conda install -c conda-forge seaborn cdo nco ...
    ```
 
 
