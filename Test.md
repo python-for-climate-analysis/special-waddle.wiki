@@ -117,6 +117,34 @@ You can continue to install other packages in this environment:
    conda install -c conda-forge xesmf esmpy=7.1.0 dask scipy jupyterlab
    ```
 
+* [pyroms](https://github.com/ESMG/pyroms) for ROMS (Regional Ocean Modeling System):
+
+   The following are required and are all available from Conda-Forge.
+
+    * Python >= 3.4 (Python 3.8 currently recommended for new environments)
+    * numpy
+    * scipy
+    * matplotlib
+    * basemap
+    * netcdf4
+    * **cftime**
+    * **lpsolve55**
+    * **pip**
+
+    The following is optional: Pyroms can be built and run without it but some of the functionality will be missing.
+
+    * scrip, a Python implementation of [SCRIP](https://github.com/SCRIP-Project/SCRIP), the Spherical Coordinate Remapping and Interpolation Package. This is used by the pyroms module. The Python scrip code (a rather old version) is [bundled in pyroms](https://github.com/ESMG/pyroms/tree/python3/pyroms/external/scrip) and can be built and installed separately as described below. 
+    * In future we plan to move from the bundled scrip code to a stand-alone package like [ESMF/ESMPy](https://www.earthsystemcog.org/projects/esmpy/) or PySCRIP.
+
+    The following is optional and provides high-resolution coastlines for basemap:
+
+    * **basemap-data-hires**
+
+    ```bash
+    conda install -c conda-forge cftime lpsolve55 pip
+    ```
+
+
 * Extra packages
 
    ```bash
