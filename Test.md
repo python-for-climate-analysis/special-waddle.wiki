@@ -33,13 +33,13 @@
 
 After the installation, create a new clean environment with conda:
 ```bash
-$ conda create -n xesmf_env python=3.7
+$ conda create -n xesmf_p38 python=3.8
 ``` 
 
 Once the conda environment is created, you must activate conda environment:
 ```bash
-$ conda activate xesmf_env
-$ echo "conda activate xesmf_env" >> .~/.bashrc
+$ conda activate xesmf_p38
+$ echo "conda activate xesmf_p38" >> .~/.bashrc
 ```
 
 ## Installing python packages
@@ -58,7 +58,7 @@ You can continue to install other packages in this environment:
 
    Installing via Conda:
    ```bash
-   $ conda install -c conda-forge wrf-python xarray pynio netcdf4 pyngl matplotlib cartopy basemap
+   $ conda install -c conda-forge wrf-python
    ```
 
    The following packages will be downloaded:
