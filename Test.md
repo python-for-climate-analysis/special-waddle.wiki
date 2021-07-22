@@ -94,7 +94,7 @@ You can continue to install other packages in this environment:
 
    Installing extra packages:
    ```bash
-   $ conda install -c conda-forge netcdf4 matplotlib cartopy basemap pandas
+   $ conda install -c conda-forge netcdf4 matplotlib cartopy basemap
    ```
 
 
