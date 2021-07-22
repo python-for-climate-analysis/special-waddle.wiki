@@ -95,8 +95,6 @@ You can continue to install other packages in this environment:
    Installing extra packages:
    ```bash
    $ conda install -c conda-forge netcdf4 matplotlib cartopy basemap
-   $ conda install -c conda-forge pynio
-   $ conda install -c conda-forge pyngl
    ```
 
 
