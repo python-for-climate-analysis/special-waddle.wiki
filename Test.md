@@ -60,7 +60,42 @@ You can continue to install other packages in this environment:
    ```bash
    conda install -c conda-forge wrf-python xarray pynio netcdf4 pyngl matplotlib cartopy basemap
    ```
-![dd](conda_install_wrf_python.png)
+
+   The following packages will be downloaded:
+
+   ```
+    package                    |            build
+    ---------------------------|-----------------
+    _libgcc_mutex-0.1          |      conda_forge           3 KB  conda-forge
+    _openmp_mutex-4.5          |            1_gnu          22 KB  conda-forge
+    ca-certificates-2021.5.30  |       ha878542_0         136 KB  conda-forge
+    certifi-2021.5.30          |   py37h89c1867_0         141 KB  conda-forge
+    libblas-3.9.0              |       9_openblas          11 KB  conda-forge
+    libcblas-3.9.0             |       9_openblas          11 KB  conda-forge
+    libgcc-ng-9.3.0            |      h2828fa1_19         7.8 MB  conda-forge
+    libgfortran-ng-9.3.0       |      hff62375_19          22 KB  conda-forge
+    libgfortran5-9.3.0         |      hff62375_19         2.0 MB  conda-forge
+    libgomp-9.3.0              |      h2828fa1_19         376 KB  conda-forge
+    liblapack-3.9.0            |       9_openblas          11 KB  conda-forge
+    libopenblas-0.3.15         |pthreads_h8fe5266_1         9.2 MB  conda-forge
+    numpy-1.19.5               |   py37h038b26d_2         5.3 MB  conda-forge
+    openssl-1.1.1k             |       h7f98852_0         2.1 MB  conda-forge
+    pandas-1.0.5               |   py37h0da4684_0        10.1 MB  conda-forge
+    python-dateutil-2.8.2      |     pyhd8ed1ab_0         240 KB  conda-forge
+    python_abi-3.7             |          2_cp37m           4 KB  conda-forge
+    pytz-2021.1                |     pyhd8ed1ab_0         239 KB  conda-forge
+    six-1.16.0                 |     pyh6c4a22f_0          14 KB  conda-forge
+    wrapt-1.12.1               |   py37h5e8e339_3          47 KB  conda-forge
+    wrf-python-1.3.2.6         |   py37h4536401_0         5.1 MB  conda-forge
+    xarray-0.18.2              |     pyhd8ed1ab_0         599 KB  conda-forge
+    ------------------------------------------------------------
+                                           Total:        43.4 MB
+   ```
+
+   Installing extra packages:
+   ```bash
+   conda install -c conda-forge pynio netcdf4 pyngl matplotlib cartopy basemap
+   ```
 
 
 * [xESMF](https://xesmf.readthedocs.io/en/latest/index.html) (python>=3.5) for regridding:
@@ -71,7 +106,7 @@ You can continue to install other packages in this environment:
 
    Getting xESMF is as simple as:
    ```bash
-   conda install -c conda-forge xesmf xarray dask netCDF4 matplotlib cartopy scipy jupyterlab
+   conda install -c conda-forge xesmf
    ```
 
    Some platforms you might get
@@ -79,13 +114,13 @@ You can continue to install other packages in this environment:
 
    So, I highly recommend to install ESMPy version as below:
    ```bash
-   conda install -c conda-forge xesmf esmpy=7.1.0 xarray dask netCDF4 matplotlib cartopy scipy jupyterlab
+   conda install -c conda-forge xesmf esmpy=7.1.0 dask scipy jupyterlab
    ```
 
 * Extra packages
 
    ```bash
-   conda install -c conda-forge seaborn
+   conda install -c conda-forge seaborn ...
    ```
 
 
