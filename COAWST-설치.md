@@ -12,10 +12,11 @@
  * 환경변수 선언
 
    ```bash
-   $ module load PrgEnv-cray
-   $ module load cray-hdf5
-   $ module load cray-netcdf
-
+   $ export NETCDF_INCDIR=$NETCDF/include
+   $ export NETCDF_LIBDIR=$NETCDF/lib
+   $ export NETCDF_CONFIG=$NETCDF/bin/nc-config
+   $ export MCT_INCDIR=$HOME/mpich2/mct/include
+   $ export MCT_LIBDIR=$HOME/mpich2/mct/lib
    ```
 
 
