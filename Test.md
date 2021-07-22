@@ -1,7 +1,7 @@
-# Main title
+# Preparation of environment with Conda
 ## 
 ## Features
-- one
+- anaconda2 (https://docs.anaconda.com/anaconda/install/linux/)
 - two
 - three
 - four
